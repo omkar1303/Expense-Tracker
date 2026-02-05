@@ -2,10 +2,6 @@
 
 A modern, professional expense tracking web application built with **Firebase** and beautiful **glassmorphism UI**. Track your income, expenses, set budgets, and gain insights into your spending habits.
 
-![Version](https://img.shields.io/badge/version-2.0.0-blue)
-![Firebase](https://img.shields.io/badge/Firebase-10.7.1-orange)
-![License](https://img.shields.io/badge/license-MIT-green)
-
 ---
 
 ## ✨ Features
@@ -61,52 +57,6 @@ expense-tracker/
 └── requirements.md # Technical requirements
 ```
 
----
-
-## 🔧 Setup Instructions
-
-### 1. Clone or Download
-```bash
-git clone https://github.com/yourusername/expense-tracker.git
-cd expense-tracker
-```
-
-### 2. Firebase Configuration
-The app is pre-configured with a Firebase project. To use your own:
-
-1. Go to [Firebase Console](https://console.firebase.google.com/)
-2. Create a new project
-3. Enable **Authentication** (Email/Password)
-4. Enable **Firestore Database**
-5. Replace the config in `index.html`:
-
-```javascript
-const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
-```
-
-### 3. Run Locally
-Open `index.html` in a browser, or use a local server:
-
-```bash
-# Using Python
-python -m http.server 8080
-
-# Using Node.js
-npx serve .
-
-# Using VS Code
-# Install "Live Server" extension and click "Go Live"
-```
-
----
-
 ## 📱 Categories
 
 | Icon | Category | Use Case |
@@ -129,12 +79,6 @@ Toggle dark mode using the moon/sun icon in the navbar. Your preference is saved
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
----
-
 ## 👨‍💻 Author
 
 **Omkar Pawar**
@@ -146,3 +90,4 @@ This project is licensed under the MIT License.
 - [Firebase](https://firebase.google.com/) for backend services
 - [Chart.js](https://www.chartjs.org/) for beautiful charts
 - [Google Fonts](https://fonts.google.com/) for Inter typeface
+
